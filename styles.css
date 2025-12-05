@@ -1,0 +1,24 @@
+/* styles.css */
+
+/* Efecto de cristal para el sidebar en móvil */
+.glass-effect {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /* Soporte para Safari */
+    background-color: rgba(30, 41, 59, 0.9);
+}
+
+/* Configuraciones globales adicionales si las necesitas */
+body {
+    scroll-behavior: smooth;
+}
+/* Efecto de cristal para el sidebar en móvil (para que el fondo se vea borroso) */
+.glass-effect {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background-color: rgba(30, 41, 59, 0.9);
+}
+
+/* Para un desplazamiento suave al hacer clic en los enlaces de navegación */
+body {
+    scroll-behavior: smooth;
+}
