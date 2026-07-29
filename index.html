@@ -13,7 +13,7 @@
     <script src="https://cdn.tailwindcss.com"></script>
 
     <!-- Iconos Lucide -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 
     <!-- Configuración de colores (Debe mantenerse aquí al usar CDN) -->
     <script>
@@ -60,7 +60,7 @@
             <!-- Navegación -->
             <nav class="flex-1 px-4 py-6 space-y-2 overflow-y-auto">
                 <a href="#inicio"
-                    class="flex items-center gap-3 px-4 py-3 text-sm font-medium bg-primary/10 text-primary rounded-lg hover:bg-primary hover:text-white transition-colors nav-link">
+                    class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-400 rounded-lg hover:bg-slate-700 hover:text-white transition-colors nav-link">
                     <i data-lucide="home" class="w-5 h-5"></i> Inicio
                 </a>
                 <a href="#proyectos"
@@ -71,23 +71,18 @@
                     class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-400 rounded-lg hover:bg-slate-700 hover:text-white transition-colors nav-link">
                     <i data-lucide="cpu" class="w-5 h-5"></i> Tecnologías
                 </a>
-                <a href="#formacion"
+                <a href="#formacion-idiomas"
                     class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-400 rounded-lg hover:bg-slate-700 hover:text-white transition-colors nav-link">
-                    <i data-lucide="graduation-cap" class="w-5 h-5"></i> Formación
-                </a>
-                <a href="#idiomas"
-                    class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-400 rounded-lg hover:bg-slate-700 hover:text-white transition-colors nav-link">
-                    <i data-lucide="languages" class="w-5 h-5"></i> Idiomas
+                    <i data-lucide="graduation-cap" class="w-5 h-5"></i> Formación e Idiomas
                 </a>
                 <a href="#contacto"
                     class="flex items-center gap-3 px-4 py-3 text-sm font-medium text-slate-400 rounded-lg hover:bg-slate-700 hover:text-white transition-colors nav-link">
                     <i data-lucide="mail" class="w-5 h-5"></i> Contacto
                 </a>
-
             </nav>
 
             <div class="p-4 border-t border-slate-700 text-center text-xs text-slate-500">
-                &copy; 2024 Tu Portafolio
+                &copy; 2026 Sofia Magali Raia
             </div>
         </aside>
 
@@ -106,30 +101,62 @@
                         Hola, soy <span class="text-primary">Sofia</span>
                     </h1>
                     <p class="text-lg text-slate-400 max-w-xl mx-auto md:mx-0 leading-relaxed">
-                        Soy desarrolladora full stack con una fuerte inclinación por el desarrollo backend. 
-                        
-                        Me especializo en construir APIs REST, manejar datos y diseñar la lógica que sostiene las aplicaciones. 
-                        Disfruto crear soluciones claras, mantenibles y orientadas al usuario, aplicando buenas prácticas y 
-                        procesos bien organizados. 
-
-                        También trabajo en frontend para completar proyectos end-to-end y transformar ideas en productos 
-                        funcionales. 
-                        
-                        Me motiva aprender, mejorar y acompañar a otros en su formación como desarrolladores.
+                        Desarrolladora Full Stack con alma de Backend. Me apasiona diseñar la estructura lógica detrás
+                        de productos digitales de gran alcance, aportando soluciones eficientes, testeadas y altamente
+                        mantenibles.
+                        <br><br>
+                        Mi enfoque técnico se centra en la construcción de arquitecturas robustas y APIs sólidas
+                        utilizando Java (Spring Boot) y Python (FastAPI), conectadas a bases de datos relacionales bien
+                        modeladas. Soy metódica por naturaleza: antes de escribir la primera línea de código, priorizo
+                        el análisis de diagramas y requerimientos del usuario para comprender la necesidad real del
+                        negocio. Creo firmemente en la calidad del software; programo pensando en mis compañeros,
+                        entregando código limpio, estructurado y documentado que facilite la escalabilidad del proyecto.
+                        <br><br>
+                        Mi rol en la docencia universitaria moldeó mi visión del trabajo en equipo. Fomento la
+                        comunicación clara, la empatía y la creación de un ambiente colaborativo y seguro donde las
+                        preguntas son bienvenidas y el crecimiento colectivo es la prioridad.
+                        <br><br>
+                        Soy una profesional disciplinada, orientada a objetivos y con gran capacidad para priorizar
+                        tareas manteniendo un equilibrio saludable. Busco integrarme a una compañía estructurada,
+                        innovadora y con un fuerte impacto comercial, donde pueda aportar valor técnico desde el primer
+                        commit, colaborar en metodologías ágiles y construir un camino sólido hacia futuros roles de
+                        liderazgo.
                     </p>
 
                     <div class="flex flex-wrap justify-center md:justify-start gap-4 pt-4">
+                        <!-- BOTÓN LINKEDIN -->
                         <a href="https://www.linkedin.com/in/sofia-raia97/" target="_blank"
                             class="flex items-center gap-2 px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-all hover:-translate-y-1 shadow-lg shadow-blue-600/20">
-                            <i data-lucide="linkedin" class="w-5 h-5"></i> LinkedIn
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                            LinkedIn
                         </a>
+
+                        <!-- BOTÓN GITHUB -->
                         <a href="https://github.com/Sofia-Raia" target="_blank"
                             class="flex items-center gap-2 px-6 py-3 bg-slate-800 text-white rounded-lg hover:bg-slate-700 transition-all hover:-translate-y-1 border border-slate-600">
-                            <i data-lucide="github" class="w-5 h-5"></i> GitHub
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                            </svg>
+                            GitHub
                         </a>
+
+
+                        <!-- BOTÓN CV -->
                         <a href="./CurriculumSofiaRaia2026.pdf" target="_blank"
                             class="flex items-center gap-2 px-6 py-3 bg-transparent text-primary border border-primary rounded-lg hover:bg-primary/10 transition-all hover:-translate-y-1">
-                            <i data-lucide="file-text" class="w-5 h-5"></i> Descargar CV
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                                <polyline points="10 9 9 9 8 9"></polyline>
+                            </svg>
+                            Descargar CV
                         </a>
                     </div>
                 </div>
@@ -153,6 +180,148 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
+
+                    <!-- PROYECTO 4: FOOD STORE (GESTIÓN DE PEDIDOS FULL-STACK) -->
+                    <article
+                        class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors group relative">
+
+                        <!-- CARRUSEL PRINCIPAL -->
+                        <div class="h-48 relative group/slider overflow-hidden">
+
+                            <div id="carousel-foodstore"
+                                class="flex h-full w-full transition-transform duration-500 ease-out" data-index="0">
+                                <img src="./fotosP4/img1.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer" alt="Tienda y Catálogo"
+                                    onclick="openModal(3, 0)">
+                                <img src="./fotosP4/img2.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer"
+                                    alt="Panel Admin Cloudinary" onclick="openModal(3, 1)">
+                                <img src="./fotosP4/img3.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer"
+                                    alt="Confirmación de Pedido" onclick="openModal(3, 2)">
+                                <img src="./fotosP4/img4.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer"
+                                    alt="Tablero Kanban de Pedidos" onclick="openModal(3, 3)">
+                                <img src="./fotosP4/img5.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer" alt="Detalle Adicional"
+                                    onclick="openModal(3, 4)">
+                            </div>
+
+                            <!-- BOTÓN ANTERIOR -->
+                            <button type="button" onclick="moveCarousel('carousel-foodstore', -1)"
+                                class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/70 hover:bg-black text-white p-2 rounded-full z-20 cursor-pointer transition-colors shadow-lg border border-white/10">
+                                <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                            </button>
+
+                            <!-- BOTÓN SIGUIENTE -->
+                            <button type="button" onclick="moveCarousel('carousel-foodstore', 1)"
+                                class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/70 hover:bg-black text-white p-2 rounded-full z-20 cursor-pointer transition-colors shadow-lg border border-white/10">
+                                <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                            </button>
+                        </div>
+
+                        <!-- CONTENIDO -->
+                        <div class="p-6 relative z-10 bg-card">
+                            <h3 class="text-xl font-bold text-white mb-2">Food Store. Sistema de Gestión de Pedidos de
+                                Comida</h3>
+                            <p class="text-slate-400 text-sm mb-4">
+                                Aplicación web full-stack para la gestión de pedidos: catálogo interactivo, carga
+                                dinámica de imágenes (Cloudinary), pagos con MercadoPago Checkout Pro, máquina de
+                                estados finita (FSM) para pedidos y actualizaciones en tiempo real mediante WebSockets.
+                            </p>
+
+                            <!-- BADGES / TECNOLOGÍAS -->
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">FastAPI</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Python</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">React</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">TypeScript</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">PostgreSQL</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">WebSockets</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">MercadoPago</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Cloudinary</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Docker</span>
+                            </div>
+
+                            <!-- LINKS -->
+                            <div class="flex flex-col gap-2">
+                                <a href="https://github.com/Sofia-Raia/Bits-Bytes_Food_Store" target="_blank"
+                                    class="flex items-center justify-between text-white hover:text-primary transition-colors text-sm font-medium">
+                                    Ver código completo <i data-lucide="github" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    <!-- PROYECTO 5: SISTEMA DE REGISTRO DE EVENTOS & VENTA DE CURSOS -->
+                    <article
+                        class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors group relative">
+
+                        <!-- CARRUSEL PRINCIPAL -->
+                        <div class="h-48 relative group/slider overflow-hidden">
+
+                            <div id="carousel-eventos-cursos"
+                                class="flex h-full w-full transition-transform duration-500 ease-out" data-index="0">
+                                <!-- Asegúrate de colocar tus fotos en la carpeta ./fotosP5/ con estos nombres o ajústalos según tus imágenes -->
+                                <img src="./fotosP5/foto1.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer" alt="Cursos y Venta"
+                                    onclick="openModal(4, 0)">
+                                <img src="./fotosP5/foto2.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer" alt="Listado y Filtros"
+                                    onclick="openModal(4, 1)">
+                                <img src="./fotosP5/foto3.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer" alt="Login JWT y Roles"
+                                    onclick="openModal(4, 2)">
+                                <img src="./fotosP5/foto4.jpeg"
+                                    class="min-w-full h-full object-cover block cursor-pointer"
+                                    alt="Checkout Mercado Pago" onclick="openModal(4, 3)">
+                            </div>
+
+                            <!-- BOTÓN ANTERIOR -->
+                            <button type="button" onclick="moveCarousel('carousel-eventos-cursos', -1)"
+                                class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/70 hover:bg-black text-white p-2 rounded-full z-20 cursor-pointer transition-colors shadow-lg border border-white/10">
+                                <i data-lucide="chevron-left" class="w-6 h-6"></i>
+                            </button>
+
+                            <!-- BOTÓN SIGUIENTE -->
+                            <button type="button" onclick="moveCarousel('carousel-eventos-cursos', 1)"
+                                class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/70 hover:bg-black text-white p-2 rounded-full z-20 cursor-pointer transition-colors shadow-lg border border-white/10">
+                                <i data-lucide="chevron-right" class="w-6 h-6"></i>
+                            </button>
+                        </div>
+
+                        <!-- CONTENIDO -->
+                        <div class="p-6 relative z-10 bg-card">
+                            <h3 class="text-xl font-bold text-white mb-2">Sistema de Registro de Eventos Tecnológicos y
+                                Venta de Cursos</h3>
+                            <p class="text-slate-400 text-sm mb-4">
+                                Aplicación Full-Stack para gestión de participantes y comercialización de
+                                capacitaciones. Implementa autenticación segura con JWT, control de acceso por roles
+                                (RBAC), arquitectura relacional unidireccional en MySQL y módulo de e-commerce integrado
+                                con Mercado Pago (Checkout Pro).
+                            </p>
+
+                            <!-- BADGES / TECNOLOGÍAS -->
+                            <div class="flex flex-wrap gap-2 mb-6">
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">React 18</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">TypeScript</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">FastAPI</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Python</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">MySQL</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">SQLModel</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">JWT (RBAC)</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Mercado Pago</span>
+                                <span class="px-2 py-1 text-xs bg-slate-700 text-primary rounded">Tailwind CSS</span>
+                            </div>
+
+                            <!-- LINKS -->
+                            <div class="flex flex-col gap-2">
+                                <a href="https://github.com/Sofia-Raia/tp9" target="_blank"
+                                    class="flex items-center justify-between text-white hover:text-primary transition-colors text-sm font-medium">
+                                    Ver código completo <i data-lucide="github" class="w-4 h-4"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
                     <!-- PROYECTO 1: AGENDA APP (CON MODAL PARA IMÁGENES) -->
                     <article
                         class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors group relative">
@@ -224,7 +393,6 @@
                             </div>
                         </div>
                     </article>
-
                     <!-- Proyecto 2. - Aplicación gestión de empleados -->
                     <article
                         class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors group relative">
@@ -289,7 +457,6 @@
                             </div>
                         </div>
                     </article>
-
                     <!-- Proyecto 3 -Tienda Online -->
                     <article
                         class="bg-card rounded-xl overflow-hidden border border-slate-700 hover:border-primary transition-colors group relative">
@@ -361,6 +528,8 @@
                             </div>
                         </div>
                     </article>
+
+
                 </div>
             </section>
 
@@ -370,37 +539,75 @@
                     <span class="w-12 h-1 bg-primary rounded"></span>
                     <h2 class="text-3xl font-bold text-white">Tecnologías</h2>
                 </div>
+
                 <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
+
+                    <!-- Frontend & Diseño -->
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="file-code" class="w-8 h-8 mx-auto text-orange-500 mb-2"></i><span
-                            class="font-medium">HTML5</span>
+                        <svg class="w-8 h-8 mx-auto text-orange-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z" />
+                            <polyline points="14 2 14 8 20 8" />
+                            <path d="m10 13-2 2 2 2" />
+                            <path d="m14 17 2-2-2-2" />
+                        </svg>
+                        <span class="font-medium">HTML5</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="palette" class="w-8 h-8 mx-auto text-blue-500 mb-2"></i><span
-                            class="font-medium">CSS3</span>
+                        <svg class="w-8 h-8 mx-auto text-blue-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="13.5" cy="6.5" r=".5" />
+                            <circle cx="17.5" cy="10.5" r=".5" />
+                            <circle cx="8.5" cy="7.5" r=".5" />
+                            <circle cx="6.5" cy="12.5" r=".5" />
+                            <path
+                                d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z" />
+                        </svg>
+                        <span class="font-medium">CSS3</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="braces" class="w-8 h-8 mx-auto text-yellow-400 mb-2"></i><span
-                            class="font-medium">JavaScript</span>
+                        <svg class="w-8 h-8 mx-auto text-yellow-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1" />
+                            <path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1" />
+                        </svg>
+                        <span class="font-medium">JavaScript</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="atom" class="w-8 h-8 mx-auto text-cyan-400 mb-2"></i><span
-                            class="font-medium">React</span>
+                        <svg class="w-8 h-8 mx-auto mb-2" viewBox="0 0 256 256">
+                            <rect width="256" height="256" fill="#3178C6" rx="12" />
+                            <path fill="#FFF"
+                                d="M142.8 116.5v12.4h-22.9v67.4h-16.9v-67.4H80.1v-12.4h62.7zM182.3 196.3c-4.1 2.1-9.5 3.2-15.9 3.2-9.7 0-17.1-2.8-22-8.3-4.9-5.6-7.5-13.8-7.4-24.7h16.5c.2 6.7 1.4 11.6 3.6 14.7 2.2 3.1 5.7 4.7 10.4 4.7 3.8 0 6.6-.8 8.4-2.5 1.8-1.7 2.7-3.9 2.7-6.7 0-2.5-.8-4.6-2.4-6.4-1.6-1.8-4.4-3.5-8.5-5.1l-10.6-4.2c-7.1-2.8-12.3-6.2-15.5-10.3-3.2-4.1-4.8-9.4-4.8-15.8 0-8.3 2.7-14.8 8.2-19.6 5.5-4.8 12.9-7.2 22-7.2 9.2 0 16.3 2.4 21.3 7.1 5 4.7 7.8 11.6 8.3 20.8H181c-.5-5.6-2-9.7-4.4-12.3-2.4-2.6-6-3.9-10.8-3.9-3.7 0-6.6.8-8.7 2.5a8.1 8.1 0 0 0-3.2 6.7c0 2.5.7 4.6 2.1 6.3 1.4 1.7 4.1 3.3 8 4.8l12 4.6c7.5 2.9 12.7 6.4 15.6 10.6 2.9 4.1 4.4 9.6 4.4 16.3-.1 8.4-2.2 14.9-6.3 19z" />
+                        </svg>
+                        <span class="font-medium">TypeScript</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="server" class="w-8 h-8 mx-auto text-green-500 mb-2"></i><span
-                            class="font-medium">Node.js</span>
+                        <svg class="w-8 h-8 mx-auto text-cyan-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="1" />
+                            <path
+                                d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z" />
+                            <path
+                                d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z" />
+                        </svg>
+                        <span class="font-medium">React</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="database" class="w-8 h-8 mx-auto text-white mb-2"></i><span
-                            class="font-medium">SQL</span>
+                        <svg class="w-8 h-8 mx-auto mb-2" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z"
+                                fill="#38bdf8" />
+                        </svg>
+                        <span class="font-medium">Tailwind CSS</span>
                     </div>
+
+                    <!-- Backend -->
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
                         <svg class="w-8 h-8 mx-auto mb-2" viewBox="0 0 24 24" fill="none">
@@ -426,21 +633,98 @@
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="code-2" class="w-8 h-8 mx-auto text-yellow-400 mb-2"></i>
+                        <svg class="w-8 h-8 mx-auto text-yellow-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m18 16 4-4-4-4" />
+                            <path d="m6 8-4 4 4 4" />
+                            <path d="m14.5 4-5 16" />
+                        </svg>
                         <span class="font-medium">Python</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <svg class="w-8 h-8 mx-auto mb-2" viewBox="0 0 256 256">
-                            <rect width="256" height="256" fill="#3178C6" />
-                            <path fill="#FFF"
-                                d="M142.8 116.5v12.4h-22.9v67.4h-16.9v-67.4H80.1v-12.4h62.7zM182.3 196.3c-4.1 2.1-9.5 3.2-15.9 3.2-9.7 0-17.1-2.8-22-8.3-4.9-5.6-7.5-13.8-7.4-24.7h16.5c.2 6.7 1.4 11.6 3.6 14.7 2.2 3.1 5.7 4.7 10.4 4.7 3.8 0 6.6-.8 8.4-2.5 1.8-1.7 2.7-3.9 2.7-6.7 0-2.5-.8-4.6-2.4-6.4-1.6-1.8-4.4-3.5-8.5-5.1l-10.6-4.2c-7.1-2.8-12.3-6.2-15.5-10.3-3.2-4.1-4.8-9.4-4.8-15.8 0-8.3 2.7-14.8 8.2-19.6 5.5-4.8 12.9-7.2 22-7.2 9.2 0 16.3 2.4 21.3 7.1 5 4.7 7.8 11.6 8.3 20.8H181c-.5-5.6-2-9.7-4.4-12.3-2.4-2.6-6-3.9-10.8-3.9-3.7 0-6.6.8-8.7 2.5a8.1 8.1 0 0 0-3.2 6.7c0 2.5.7 4.6 2.1 6.3 1.4 1.7 4.1 3.3 8 4.8l12 4.6c7.5 2.9 12.7 6.4 15.6 10.6 2.9 4.1 4.4 9.6 4.4 16.3-.1 8.4-2.2 14.9-6.3 19z" />
+                        <svg class="w-8 h-8 mx-auto text-teal-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" />
                         </svg>
-                        <span class="font-medium">TypeScript</span>
+                        <span class="font-medium">FastAPI</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="git-branch" class="w-8 h-8 mx-auto text-orange-500 mb-2"></i>
+                        <svg class="w-8 h-8 mx-auto text-green-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                            <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                            <line x1="6" x2="6.01" y1="6" y2="6" />
+                            <line x1="6" x2="6.01" y1="18" y2="18" />
+                        </svg>
+                        <span class="font-medium">Node.js</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-slate-300 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22v-5" />
+                            <path d="M9 8V2" />
+                            <path d="M15 8V2" />
+                            <path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z" />
+                        </svg>
+                        <span class="font-medium">API REST</span>
+                    </div>
+
+                    <!-- Bases de Datos -->
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-white mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                            <path d="M3 12A9 3 0 0 0 21 12" />
+                        </svg>
+                        <span class="font-medium">SQL</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-blue-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                            <path d="M3 12A9 3 0 0 0 21 12" />
+                        </svg>
+                        <span class="font-medium">MySQL</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-purple-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3" />
+                            <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+                            <path d="M3 12A9 3 0 0 0 21 12" />
+                        </svg>
+                        <span class="font-medium">NoSQL</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-green-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                        </svg>
+                        <span class="font-medium">MongoDB</span>
+                    </div>
+
+                    <!-- Infraestructura, Herramientas & DevOps -->
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-orange-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="6" x2="6" y1="3" y2="15" />
+                            <circle cx="18" cy="6" r="3" />
+                            <circle cx="6" cy="18" r="3" />
+                            <path d="M18 9a9 9 0 0 1-9 9" />
+                        </svg>
                         <span class="font-medium">Git</span>
                     </div>
                     <div
@@ -461,8 +745,50 @@
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="database" class="w-8 h-8 mx-auto text-green-400 mb-2"></i>
-                        <span class="font-medium">NoSQL</span>
+                        <svg class="w-8 h-8 mx-auto text-blue-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                            <polyline points="2 12 12 17 22 12" />
+                            <polyline points="2 17 12 22 22 17" />
+                        </svg>
+                        <span class="font-medium">Compose</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-red-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M19.07 4.93A10 10 0 0 0 6.99 3.34" />
+                            <path d="M4 6h.01" />
+                            <path d="M2.29 9.62A10 10 0 1 0 21.31 8.35" />
+                            <path d="M16.24 7.76A6 6 0 1 0 8.23 16.67" />
+                            <path d="M12 18h.01" />
+                            <path d="M17.99 11.66A6 6 0 0 1 15.77 16.67" />
+                            <circle cx="12" cy="12" r="2" />
+                            <path d="m13.41 10.59 5.66-5.66" />
+                        </svg>
+                        <span class="font-medium">Nmap</span>
+                    </div>
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-orange-500 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2" />
+                            <path d="m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06" />
+                            <path d="m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8" />
+                        </svg>
+                        <span class="font-medium">n8n</span>
+                    </div>
+
+                    <!-- Metodologías & Gestión -->
+                    <div
+                        class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
+                        <svg class="w-8 h-8 mx-auto text-purple-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="8" height="8" x="3" y="3" rx="2" />
+                            <path d="M7 11v4a2 2 0 0 0 2 2h4" />
+                            <rect width="8" height="8" x="13" y="13" rx="2" />
+                        </svg>
+                        <span class="font-medium">Scrum</span>
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
@@ -474,15 +800,22 @@
                     </div>
                     <div
                         class="p-4 bg-card border border-slate-700 rounded-lg text-center hover:bg-slate-700/50 transition-colors">
-                        <i data-lucide="workflow" class="w-8 h-8 mx-auto text-purple-400 mb-2"></i>
-                        <span class="font-medium">Scrum</span>
+                        <svg class="w-8 h-8 mx-auto text-blue-400 mb-2" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                            <rect width="3" height="9" x="7" y="7" />
+                            <rect width="3" height="5" x="14" y="7" />
+                        </svg>
+                        <span class="font-medium">Trello</span>
                     </div>
+
                 </div>
             </section>
 
             <!-- SECCIÓN FORMACIÓN Y IDIOMAS -->
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 pt-10">
-                <section id="formacion">
+            <section id="formacion-idiomas" class="grid grid-cols-1 lg:grid-cols-2 gap-12 pt-10">
+                <!-- Columna 1: Formación -->
+                <div>
                     <div class="flex items-center gap-4 mb-8">
                         <span class="w-12 h-1 bg-primary rounded"></span>
                         <h2 class="text-3xl font-bold text-white">Formación</h2>
@@ -503,11 +836,11 @@
                             <h4 class="text-xl font-bold text-white">Programación Web Full Stack</h4>
                             <p class="text-primary text-sm mb-2">EGG Corporation | 2023</p>
                         </div>
-
                     </div>
-                </section>
+                </div>
 
-                <section id="idiomas">
+                <!-- Columna 2: Idiomas -->
+                <div>
                     <div class="flex items-center gap-4 mb-8">
                         <span class="w-12 h-1 bg-primary rounded"></span>
                         <h2 class="text-3xl font-bold text-white">Idiomas</h2>
@@ -520,12 +853,12 @@
                         </div>
                         <div class="border-l-2 border-slate-700 pl-6 relative">
                             <span class="absolute -left-[9px] top-0 w-4 h-4 bg-slate-700 rounded-full"></span>
-                            <h4 class="text-xl font-bold text-white">Ingles</h4>
+                            <h4 class="text-xl font-bold text-white">Inglés</h4>
                             <p class="text-primary text-sm mb-2">Intermedio-Alto (B2)</p>
                         </div>
                     </div>
-                </section>
-            </div>
+                </div>
+            </section>
 
             <!-- CONTACTO -->
             <section id="contacto" class="pt-20 pb-10">
@@ -534,11 +867,28 @@
                     <h2 class="text-3xl font-bold text-white mb-4">¿Interesado en trabajar juntos?</h2>
                     <p class="text-slate-400 mb-8 max-w-2xl mx-auto">Estoy abierto a nuevas oportunidades.</p>
                     <div class="flex flex-col md:flex-row justify-center gap-4">
+
+                        <!-- Botón Enviar Correo con ícono -->
                         <a href="mailto:sofiaraia246@outlook.es"
-                            class="px-8 py-3 bg-primary text-white font-bold rounded-lg hover:bg-blue-600 transition-colors">Enviar
-                            Correo</a>
+                            class="flex items-center justify-center gap-2 px-8 py-3 bg-primary text-white font-bold rounded-lg hover:bg-blue-600 transition-colors">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            Enviar Correo
+                        </a>
+
+                        <!-- Botón LinkedIn con ícono -->
                         <a href="https://www.linkedin.com/in/sofia-raia97/" target="_blank"
-                            class="px-8 py-3 bg-card border border-slate-600 text-white font-bold rounded-lg hover:bg-slate-700 transition-colors">LinkedIn</a>
+                            class="flex items-center justify-center gap-2 px-8 py-3 bg-card border border-slate-600 text-white font-bold rounded-lg hover:bg-slate-700 transition-colors">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                            </svg>
+                            LinkedIn
+                        </a>
+
                     </div>
                     <div class="mt-12 pt-8 border-t border-slate-700/50 text-sm text-slate-500">
                         <p>Diseñado con ❤️ • sofiaraia246@outlook.es</p>
